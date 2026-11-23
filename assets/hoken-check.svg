@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-label="ペット保険で確認する4つの観点の図解">
+  <rect width="800" height="400" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="64" fill="#0B2A4A"/>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">シニアで保険を見るときの確認 4つ</text>
+  <g font-family="sans-serif">
+    <g>
+      <rect x="24" y="88" width="368" height="128" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="120" r="15" fill="#0F4C81"/><text x="58" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="86" y="126" font-size="16" font-weight="700" fill="#1F2933">新規加入の年齢上限</text>
+      <text x="40" y="156" font-size="13" fill="#5B6770">入れる年齢に上限がある保険が多い。</text>
+      <text x="40" y="176" font-size="13" fill="#5B6770">まず「今の年齢で新規加入できるか」を確認。</text>
+      <text x="40" y="196" font-size="13" fill="#5B6770">上限は会社・プランごとに異なる。</text>
+    </g>
+    <g>
+      <rect x="408" y="88" width="368" height="128" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="120" r="15" fill="#0F4C81"/><text x="442" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="470" y="126" font-size="16" font-weight="700" fill="#1F2933">既往症・治療中の扱い</text>
+      <text x="424" y="156" font-size="13" fill="#5B6770">加入前にかかった病気やケガが</text>
+      <text x="424" y="176" font-size="13" fill="#5B6770">補償の対象外になる場合がある。</text>
+      <text x="424" y="196" font-size="13" fill="#5B6770">告知の内容と条件を先に読む。</text>
+    </g>
+    <g>
+      <rect x="24" y="232" width="368" height="128" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="264" r="15" fill="#0F4C81"/><text x="58" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="86" y="270" font-size="16" font-weight="700" fill="#1F2933">更新と保険料の変わり方</text>
+      <text x="40" y="300" font-size="13" fill="#5B6770">年齢が上がると保険料も上がる設計が多い。</text>
+      <text x="40" y="320" font-size="13" fill="#5B6770">高齢期まで更新できるか、将来の保険料の</text>
+      <text x="40" y="340" font-size="13" fill="#5B6770">目安表が公開されているかを確認。</text>
+    </g>
+    <g>
+      <rect x="408" y="232" width="368" height="128" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="264" r="15" fill="#0F4C81"/><text x="442" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="470" y="270" font-size="16" font-weight="700" fill="#1F2933">補償割合・限度・待機期間</text>
+      <text x="424" y="300" font-size="13" fill="#5B6770">補償割合、年間・1回あたりの限度額、</text>
+      <text x="424" y="320" font-size="13" fill="#5B6770">免責金額、加入後に補償が始まるまでの</text>
+      <text x="424" y="340" font-size="13" fill="#5B6770">待機期間の有無をセットで見る。</text>
+    </g>
+  </g>
+</svg>

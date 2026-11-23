@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-label="老猫との暮らしで変える3つの場所の図解">
+  <rect width="800" height="360" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="64" fill="#0B2A4A"/>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">老猫との暮らしで変える 3つの場所</text>
+  <g font-family="sans-serif">
+    <g>
+      <rect x="24" y="88" width="240" height="220" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <rect x="24" y="88" width="240" height="46" rx="8" fill="#0F4C81"/>
+      <text x="144" y="118" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">トイレ</text>
+      <text x="44" y="166" font-size="14" fill="#1F2933">・入口の低いタイプへ</text>
+      <text x="44" y="196" font-size="14" fill="#1F2933">・数を増やして近道に</text>
+      <text x="44" y="226" font-size="14" fill="#1F2933">・静かで落ち着ける場所へ</text>
+      <text x="44" y="266" font-size="12.5" fill="#5B6770">またぐ動作がつらくなる前に</text>
+    </g>
+    <g>
+      <rect x="280" y="88" width="240" height="220" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <rect x="280" y="88" width="240" height="46" rx="8" fill="#0F4C81"/>
+      <text x="400" y="118" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">食事</text>
+      <text x="300" y="166" font-size="14" fill="#1F2933">・器に少し高さをつける</text>
+      <text x="300" y="196" font-size="14" fill="#1F2933">・滑らないマットを敷く</text>
+      <text x="300" y="226" font-size="14" fill="#1F2933">・回数と量を分けて出す</text>
+      <text x="300" y="266" font-size="12.5" fill="#5B6770">食べ方の変化は記録しておく</text>
+    </g>
+    <g>
+      <rect x="536" y="88" width="240" height="220" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <rect x="536" y="88" width="240" height="46" rx="8" fill="#0F4C81"/>
+      <text x="656" y="118" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">段差</text>
+      <text x="556" y="166" font-size="14" fill="#1F2933">・ステップで小分けに</text>
+      <text x="556" y="196" font-size="14" fill="#1F2933">・高い足場は低く見直す</text>
+      <text x="556" y="226" font-size="14" fill="#1F2933">・お気に入りの場所は残す</text>
+      <text x="556" y="266" font-size="12.5" fill="#5B6770">行動範囲を狭めすぎない</text>
+    </g>
+    <text x="400" y="338" text-anchor="middle" font-size="13" fill="#0F4C81">変えるのは少しずつ、一度に全部を変えると落ち着かなくなることがあります。</text>
+  </g>
+</svg>

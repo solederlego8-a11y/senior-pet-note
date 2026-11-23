@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="シニア期の変化のサイン6つの図解">
+  <rect width="800" height="430" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="64" fill="#0B2A4A"/>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">シニア期の変化のサイン 6つ</text>
+  <g font-family="sans-serif">
+    <g>
+      <rect x="24" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="118" r="15" fill="#0F4C81"/><text x="58" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="86" y="124" font-size="16" font-weight="700" fill="#1F2933">寝る時間が増えた</text>
+      <text x="86" y="150" font-size="13" fill="#5B6770">昼間も長く眠る・反応がゆっくりになる</text>
+    </g>
+    <g>
+      <rect x="408" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="118" r="15" fill="#0F4C81"/><text x="442" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="470" y="124" font-size="16" font-weight="700" fill="#1F2933">歩く・遊ぶ量が減った</text>
+      <text x="470" y="150" font-size="13" fill="#5B6770">散歩で立ち止まる・遊びに誘っても乗らない</text>
+    </g>
+    <g>
+      <rect x="24" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="220" r="15" fill="#0F4C81"/><text x="58" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="86" y="226" font-size="16" font-weight="700" fill="#1F2933">段差やジャンプをためらう</text>
+      <text x="86" y="252" font-size="13" fill="#5B6770">ソファや階段の前で止まる・昇りたがらない</text>
+    </g>
+    <g>
+      <rect x="408" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="220" r="15" fill="#0F4C81"/><text x="442" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="470" y="226" font-size="16" font-weight="700" fill="#1F2933">食欲・飲水量の変化</text>
+      <text x="470" y="252" font-size="13" fill="#5B6770">食べ残しが増える・水を飲む量が変わる</text>
+    </g>
+    <g>
+      <rect x="24" y="292" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="322" r="15" fill="#0F4C81"/><text x="58" y="328" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+      <text x="86" y="328" font-size="16" font-weight="700" fill="#1F2933">トイレの失敗が増えた</text>
+      <text x="86" y="354" font-size="13" fill="#5B6770">間に合わない・場所を間違えることが増える</text>
+    </g>
+    <g>
+      <rect x="408" y="292" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="322" r="15" fill="#0F4C81"/><text x="442" y="328" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">6</text>
+      <text x="470" y="328" font-size="16" font-weight="700" fill="#1F2933">夜鳴き・落ち着かなさ</text>
+      <text x="470" y="354" font-size="13" fill="#5B6770">夜中に鳴く・同じ場所をぐるぐる歩く</text>
+    </g>
+    <text x="400" y="410" text-anchor="middle" font-size="13" fill="#0F4C81">当てはまる変化が続くときは、まず動物病院で相談を。年齢のせいと決めつけないことが大切です。</text>
+  </g>
+</svg>

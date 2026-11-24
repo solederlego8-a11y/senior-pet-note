@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="老犬の食事見直し4つのポイントの図解">
+  <rect width="800" height="430" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="64" fill="#0B2A4A"/>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">老犬の食事見直し 4つのポイント</text>
+  <g font-family="sans-serif">
+    <g>
+      <rect x="24" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="118" r="15" fill="#0F4C81"/><text x="58" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="86" y="124" font-size="16" font-weight="700" fill="#1F2933">量と回数を調整する</text>
+      <text x="86" y="150" font-size="13" fill="#5B6770">1回の量を減らし回数を分ける方法もある</text>
+    </g>
+    <g>
+      <rect x="408" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="118" r="15" fill="#0F4C81"/><text x="442" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="470" y="124" font-size="16" font-weight="700" fill="#1F2933">切り替えは少しずつ</text>
+      <text x="470" y="150" font-size="13" fill="#5B6770">新しいフードの割合を段階的に増やす</text>
+    </g>
+    <g>
+      <rect x="24" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="220" r="15" fill="#0F4C81"/><text x="58" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="86" y="226" font-size="16" font-weight="700" fill="#1F2933">水分補給を忘れずに</text>
+      <text x="86" y="252" font-size="13" fill="#5B6770">水飲み場を増やし、飲む量の変化を見る</text>
+    </g>
+    <g>
+      <rect x="408" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="220" r="15" fill="#0F4C81"/><text x="442" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="470" y="226" font-size="16" font-weight="700" fill="#1F2933">記録とセットで見直す</text>
+      <text x="470" y="252" font-size="13" fill="#5B6770">体重・食べた量をメモして受診時に共有</text>
+    </g>
+    <rect x="24" y="292" width="752" height="86" rx="8" fill="#EAF1F8" stroke="#0F4C81"/>
+    <text x="400" y="328" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2933">療法食を食べている・持病がある場合は、獣医師の指示を優先</text>
+    <text x="400" y="354" text-anchor="middle" font-size="13" fill="#5B6770">自己判断で食事内容を変えず、変更はかかりつけ医に相談してから</text>
+    <text x="400" y="410" text-anchor="middle" font-size="13" fill="#0F4C81">急に全量を変えず、少しずつ。体調の変化が続くときは動物病院で相談を。</text>
+  </g>
+</svg>

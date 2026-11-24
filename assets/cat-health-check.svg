@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="老猫の自宅チェック6つのポイントの図解">
+  <rect width="800" height="430" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="64" fill="#0B2A4A"/>
+  <text x="400" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">老猫の自宅チェック 6つのポイント</text>
+  <g font-family="sans-serif">
+    <g>
+      <rect x="24" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="118" r="15" fill="#0F4C81"/><text x="58" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+      <text x="86" y="124" font-size="16" font-weight="700" fill="#1F2933">食欲</text>
+      <text x="86" y="150" font-size="13" fill="#5B6770">食べる量・残し方・食べ方の変化</text>
+    </g>
+    <g>
+      <rect x="408" y="88" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="118" r="15" fill="#0F4C81"/><text x="442" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+      <text x="470" y="124" font-size="16" font-weight="700" fill="#1F2933">水を飲む量</text>
+      <text x="470" y="150" font-size="13" fill="#5B6770">増えた・減ったの変化と器の減り方</text>
+    </g>
+    <g>
+      <rect x="24" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="220" r="15" fill="#0F4C81"/><text x="58" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+      <text x="86" y="226" font-size="16" font-weight="700" fill="#1F2933">トイレ</text>
+      <text x="86" y="252" font-size="13" fill="#5B6770">回数・量・失敗の有無の変化</text>
+    </g>
+    <g>
+      <rect x="408" y="190" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="220" r="15" fill="#0F4C81"/><text x="442" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+      <text x="470" y="226" font-size="16" font-weight="700" fill="#1F2933">体重の変化</text>
+      <text x="470" y="252" font-size="13" fill="#5B6770">決まった間隔で測って記録する</text>
+    </g>
+    <g>
+      <rect x="24" y="292" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="58" cy="322" r="15" fill="#0F4C81"/><text x="58" y="328" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+      <text x="86" y="328" font-size="16" font-weight="700" fill="#1F2933">毛づや・身づくろい</text>
+      <text x="86" y="354" font-size="13" fill="#5B6770">毛の状態とグルーミングの様子の変化</text>
+    </g>
+    <g>
+      <rect x="408" y="292" width="368" height="86" rx="8" fill="#F5F7FA" stroke="#CBD5E1"/>
+      <circle cx="442" cy="322" r="15" fill="#0F4C81"/><text x="442" y="328" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">6</text>
+      <text x="470" y="328" font-size="16" font-weight="700" fill="#1F2933">動き・過ごし方</text>
+      <text x="470" y="354" font-size="13" fill="#5B6770">寝る場所・活動量・段差の上り方の変化</text>
+    </g>
+    <text x="400" y="410" text-anchor="middle" font-size="13" fill="#0F4C81">変化が続くときは、様子見を長引かせず動物病院へ。記録が受診時の大切な情報になります。</text>
+  </g>
+</svg>

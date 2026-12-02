@@ -1,0 +1,16 @@
+# シニアペットノート
+
+> シニア期に入った犬・猫との暮らしを整理する情報サイト。老犬の介護の始め方、老猫のトイレ・食事・段差の工夫、ペット保険をシニアから見る観点を、編集部が一般情報としてまとめる。運営：Seed Works Japan（編集部）。最終更新日：2026-12-02。
+
+## 主要ページ
+
+- [トップ](https://solederlego8-a11y.github.io/senior-pet-note/)
+- [ブログ（全5本）](https://solederlego8-a11y.github.io/senior-pet-note/blog.html)
+
+## 記事
+
+- [老犬の食事の見直し方｜量・回数・切り替えの進め方](https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-shokuji-minaoshi.html)
+- [老猫の健康チェック](https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kenko-check.html)
+- [老犬の介護を始める前に｜年齢の目安と最初に見直すこと](https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-kaigo-hajimekata.html)
+- [老猫の暮らしの工夫](https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kurashi-kufuu.html)
+- [ペット保険をシニアから見る](https://solederlego8-a11y.github.io/senior-pet-note/articles/pet-hoken-senior.html)

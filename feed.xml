@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>シニアペットノート</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/</link>
+<description>シニア期に入った犬・猫との暮らしを整理する情報サイト。老犬の介護の始め方、老猫のトイレ・食事・段差の工夫、ペット保険をシニアから見る観点を、編集部が一般情報としてまとめます。</description>
+<language>ja</language>
+<lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0900</lastBuildDate>
+<atom:link href="https://solederlego8-a11y.github.io/senior-pet-note/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>老犬の食事の見直し方｜量・回数・切り替えの進め方</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-shokuji-minaoshi.html</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-shokuji-minaoshi.html</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
+<description>シニア期の犬の食事を見直すときの考え方を整理します。消化への配慮、1回の量と回数の調整、フードの切り替えを少しずつ進める手順、水分補給の工夫、療法食・持病がある場合に獣医師の指示を優先する理由まで。</description>
+</item>
+<item>
+<title>老猫の健康チェック｜自宅で見るポイントと受診の目安</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kenko-check.html</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kenko-check.html</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
+<description>老猫の体調の変化に早く気づくために、自宅で観察できるポイントを整理します。食欲、水を飲む量、トイレ、体重の変化、毛づや、動きの6つと、記録のつけ方、変化が続く場合に動物病院へ相談する目安まで。</description>
+</item>
+<item>
+<title>老犬の介護を始める前に｜年齢の目安と最初に見直すこと</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-kaigo-hajimekata.html</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/senior-pet-note/articles/roken-kaigo-hajimekata.html</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+<description>老犬の介護を始める前に確認したい、シニア期の年齢の目安、かかりつけ医での健康チェック、住まいの滑り・段差対策、寝床とトイレ、食事と体重の記録のつけ方を整理します。</description>
+</item>
+<item>
+<title>老猫との暮らしの工夫｜トイレ・食事・段差で変えること</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kurashi-kufuu.html</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/senior-pet-note/articles/roneko-kurashi-kufuu.html</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+<description>老猫との暮らしで見直したい、入口の低いトイレと数の増やし方、食べやすい器の高さと食事の出し方、ステップを使った段差対策を整理します。変えるときの進め方への注記付き。</description>
+</item>
+<item>
+<title>ペット保険はシニアから入れるか｜加入年齢の上限と確認する観点</title>
+<link>https://solederlego8-a11y.github.io/senior-pet-note/articles/pet-hoken-senior.html</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/senior-pet-note/articles/pet-hoken-senior.html</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
+<description>ペット保険にシニア期から新規加入できるかを、加入年齢の上限、既往症・治療中の病気の扱い、更新と保険料の変わり方、補償割合・限度額・待機期間の4つの観点で整理します。特定商品の推奨はしません。</description>
+</item>
+</channel>
+</rss>
